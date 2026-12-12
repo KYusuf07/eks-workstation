@@ -11,7 +11,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "remote-vibelearning "
+    bucket       = "remote-tf-state-92s-dev "
     key          = "eksctl-workstation.tfstate"
     region       = "us-east-1"
     encrypt      = true
